@@ -1,0 +1,19 @@
+{
+  "host_permissions": ["https://*/*"],
+  "manifest_version": 3,
+  "name": "Random Word Finder Test",
+  "version": "1.6",
+  "description": "Generates a random word and finds occurrences of that word on the current webpage",
+  "icons": {
+    "48": "icons/DaBox.png"
+  },
+  "action": {
+    "default_popup": "LanguiniHomepage.html",
+    "default_icon": "icons/DaBox.png"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": ["scripting", "activeTab", "storage", "alarms", "tabs"]
+}

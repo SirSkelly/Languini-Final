@@ -1,0 +1,84 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="Languini_Style.css" />
+  </head>
+
+  <body>
+    <div class="Header">
+      <div class="icon-container">
+        <img src="./icons/DaBox.png" alt="Languini Logo" />
+      </div>
+
+      <p>Languini</p>
+
+      <div class="right-side"> 
+      <button class="third-button" id="settingsBtn">Settings</button>
+      <button class="fourth-button" id="aboutBtn">About</button>
+      </div>
+    </div>
+
+    <div id="Body">
+      <div class="pet-slider-shell">
+        <button id="prevPetBtn" class="slider-arrow">&#10094;</button>
+
+        <div class="pet-container">
+          <p class="pet-name" id="pet-name"></p>
+          <p class="pet-personality" id="pet-personality"></p>
+          <div id="heartContainer"></div>
+          <button id="capBtn" class="cap-button"></button>
+
+          <img
+            class="pet-image"
+            id="pet-image"
+            src=""
+            alt="pet" />
+        </div>
+        
+        <button id="nextPetBtn" class="slider-arrow">&#10095;</button>
+      </div>
+
+      
+
+      <div id="addPetFormWrapper" class="hidden">
+        <input type="text" id="newPetName" placeholder="Pet Name" />
+
+        <select id="newPetImage">
+          <option value="./Asset/awesome_snake.png">Tan</option>
+          <option value="./Asset/awesome_snake_blue.png">Blue</option>
+          <option value="./Asset/awesome_snake_green.png">Green</option>
+        </select>
+
+        <button id="savePetBtn" class="primary-button">Save</button>
+        <button id="cancelAddPetBtn" class="secondary-button">Cancel</button>
+      </div>
+
+      <div class="pet-stats">
+        <div class="stat">
+          <span>Hunger <p id="hungerValue">10/80</p> </span>
+          <div class="bar">
+            <div id="hungerBar" class="fill"></div>
+          </div>
+        </div>
+
+        <div class="stat">
+          <span>Boredom <p id="boredomValue">10/80</p> </span>
+          <div class="bar">
+            <div id="boredomBar" class="fill"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="action-row">
+        <button id="openAddPetBtn" class="primary-button">Add Pet</button>
+        <button class="test-button" id="testHTMLGrab">Feed Pet</button>
+        <button class="fourth-button" id="exportPetBtn">Export Pet</button>
+        <button class="fourth-button" id="donateBtn">Donate</button>
+      </div>
+    </div>
+
+    <script type="module" src="dabox.js"></script>
+    <img src="bigHand.gif" id="fakeCursor" class="fake-cursor">
+  </body>
+</html>

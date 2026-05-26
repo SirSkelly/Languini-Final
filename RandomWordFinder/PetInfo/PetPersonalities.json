@@ -1,0 +1,14 @@
+[
+    [
+        {
+            "name":"Sporty",
+            "description":"This pet loves being active outdoors",
+            "favoriteWords":["ball", "stick", "running", "walking", "run" , "walk", "fetch", "throw", "dance"]
+        },
+        {
+            "name":"Gamer",
+            "description":"This pet loves to play video games",
+            "favoriteWords":["emote", "shoot", "shot", "rush", "defend", "attack", "fun", "bored", "toxic"]
+        }
+    ]
+]
